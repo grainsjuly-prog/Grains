@@ -1,0 +1,9 @@
+{
+    "terminal.integrated.profiles.windows": {
+        "Claude-CMD": {
+            "path": "cmd.exe",
+            "args": ["/k", "set PATH=C:\\Users\\milan.kumar\\.local\\bin;%PATH%"]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "Claude-CMD"
+}
